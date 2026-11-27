@@ -1,6 +1,13 @@
 export const noSeshDates = [
     // Emergency Cacncel
-
+  {
+    dateCancelled: [261127], // sortable dates in number form
+    dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
+    messages: ["No sesh Black Friday",
+      "Jared and Krissy out of town!",
+      "Unless a keyholder posts in the discord :)"
+    ]
+  },  
   {
     dateCancelled: [261030], // sortable dates in number form
     dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
