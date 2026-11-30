@@ -25,7 +25,7 @@ export let newNews = [
     expires: 261207,
     title: "Holiday Schedule!",
     lines: [
-      "No Class Thursday, Thanksgiving!",
+      "Christmas Eve and NYE are Thursdays!",
       "More details Below"
     ],
     md: "./events/2026holiday/schedule.md",

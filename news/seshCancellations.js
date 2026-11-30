@@ -1,11 +1,58 @@
 export const noSeshDates = [
     // Emergency Cacncel
-  {
-    dateCancelled: [261127], // sortable dates in number form
+
+    {
+    dateCancelled: [261210], // sortable dates in number form
     dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
-    messages: ["No sesh Black Friday",
-      "Jared and Krissy out of town!",
-      "Unless a keyholder posts in the discord :)"
+    messages: ["6:30PM Beginner Twisting Drills Workshop",
+      "7:30 Flipping Progressions as normal!"
+    ]
+  },  
+      {
+    dateCancelled: [261217], // sortable dates in number form
+    dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
+    messages: ["6:30PM Beginner Butterfly Twist Workshop",
+      "7:30 Flipping Progressions as normal!"
+    ]
+  },  
+        {
+    dateCancelled: [261224], // sortable dates in number form
+    dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
+    messages: ["All Classes cancelled Due to Christmas Eve!  Enjoy the day off!"
+    ]
+  },  
+          {
+    dateCancelled: [261231], // sortable dates in number form
+    dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
+    messages: ["All Classes cancelled Due to NYE!  Enjoy the day off!"
+    ]
+  },  
+          {
+    dateCancelled: [270107], // sortable dates in number form
+    dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
+    messages: ["6:30PM Beginner Guided Tricking!",
+      "7:30 Flipping Progressions as Normal!"
+    ]
+  },  
+            {
+    dateCancelled: [2701014], // sortable dates in number form
+    dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
+    messages: ["6:30PM Beginner Guided Tricking!",
+      "7:30 Flipping Progressions as Normal!"
+    ]
+  },
+            {
+    dateCancelled: [270121], // sortable dates in number form
+    dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
+    messages: ["6:30PM Beginner Open Tricking!",
+      "7:30 Flipping Progressions as Normal!"
+    ]
+  },    
+            {
+    dateCancelled: [270128], // sortable dates in number form
+    dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
+    messages: ["6:30PM Beginner Guided Tricking!",
+      "7:30 Flipping Progressions as Normal!"
     ]
   },  
   {
@@ -22,6 +69,14 @@ export const noSeshDates = [
 ]
 
 const archived = [
+    {
+    dateCancelled: [261127], // sortable dates in number form
+    dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
+    messages: ["No sesh Black Friday",
+      "Jared and Krissy out of town!",
+      "Unless a keyholder posts in the discord :)"
+    ]
+  },  
       {
     dateCancelled: [260905], // sortable dates in number form
     dateExpires: '', // sortable date or '' if tomorrow (1 day cancellation)
