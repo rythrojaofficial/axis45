@@ -3,17 +3,17 @@ _Running on, Skip running Drills_
 
 ## Line warm up
 1. cross body twist
-1. 2 step reach over + backbending
-1. SL pike slides
-1. grab knee + lunge + twist + Airplane
-1. bear walk + 45d bear walk
+1. SL pike slides + hs Curl
+1. grab knee + lunge Over Back + twist + Airplane
 1. 4 way shoulder hops
 1. swinging rolling heel toe
 1. backwards swing pull
 1. alt axe kick
 1. shuriken squat
-1. carioca hop
-1. figure skaters
+1. carioca hop R/L
+1. heel clicker
+1. forwards heel clicker
+1. bear walk + 45d bear walk
 
 ### lunging
 
@@ -24,7 +24,7 @@ _Running on, Skip running Drills_
 1. raiz turns
 1. swipe sit up
 1. dleg
-1. candle stand + squat & seiza
+1. 4 way plank hip
 
 IR twisting
 
@@ -33,7 +33,8 @@ IR twisting
 ### Running Drills
 _2 each_
 1. skip for height, distance
-1. alternating heel clicker
+1. 1211 2122 high knees
+1. scissors
 1. low lateral shuffle
 1. Partner Band resisted Sprinting _red & grey bands_
     1. forward, side, side, backward 
