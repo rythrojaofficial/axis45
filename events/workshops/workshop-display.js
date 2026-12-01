@@ -47,7 +47,16 @@ let workshopCodesArray = [
     {
         name:'260425spotting',
         code:'6apr25sp'
-    }
+    },
+    {
+        name:'261210twisting',
+        code:'6dectwist'
+    },
+    {
+        name:'251218btwist',
+        code:'6decbt'
+    },
+    
 
 ]
 

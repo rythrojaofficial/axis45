@@ -63,11 +63,11 @@ const navCurrent = new NavText(
   "current-offerings-link",
   "https://www.seattletricking.com/current-offerings"
 );
-const navUpcoming = new NavText(
-  "Not A Gathering 4",
-  "upcoming-link",
-  "https://www.seattletricking.com/events/2026LaborDayMini/not-a-gathering"
-);
+// const navUpcoming = new NavText(
+//   "Not A Gathering 4",
+//   "upcoming-link",
+//   "https://www.seattletricking.com/events/2026LaborDayMini/not-a-gathering"
+// );
 const navWorkouts = new NavText(
   "workouts",
   "workouts-link",

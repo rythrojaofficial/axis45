@@ -1,4 +1,15 @@
 export const upcomingWorkshops = [
+        {
+        // displayed details
+        name: 'Beginner Front and Back twisting',
+        date: 261210,
+        // 251218,
+        startTime: '6:30pm',
+        description: "Beginner Front and Back twisting Drills!",
+        prerequisites: ['Kick to Handstand (floor), cartwheel'],
+        duration: "60",
+        // hidden details
+    },
     {
         // displayed details
         name: 'Beginner Butterfly Twist',
@@ -10,17 +21,7 @@ export const upcomingWorkshops = [
         duration: "60",
         // hidden details
     },
-    {
-        // displayed details
-        name: 'Beginner Front and Back twisting',
-        date: 261210,
-        // 251218,
-        startTime: '6:30pm',
-        description: "Beginner Front and Back twisting Drills!",
-        prerequisites: ['Kick to Handstand (floor), cartwheel'],
-        duration: "60",
-        // hidden details
-    },
+
 
 ]
 const archived = [
