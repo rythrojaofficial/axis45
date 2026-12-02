@@ -56,6 +56,7 @@ export let newNews = [
     link: "",
   },
 
+
   // 5th thursday cancellation
   {
     lastActivated: "261029",
@@ -72,6 +73,15 @@ export let newNews = [
     ],
     md: "",
     link: "",
+  },
+    {
+    lastActivated: "261201",
+    active: true,
+    expires: 261228,
+    title: "December Workshops!",
+    lines: ["Instead of Foundations Thursdays 12.10 and 12.17 at 6:30pm!", "click here for schedule and details!"],
+    md: "",
+    link: "https://www.seattletricking.com/workshops",
   },
   //
 ];

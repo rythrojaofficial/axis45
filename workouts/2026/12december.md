@@ -31,7 +31,7 @@ IR twisting
 ## Exercise Back to Basics
 
 ### Running Drills
-_2 each_
+_2 Ea_
 1. skip for height, distance
 1. 1211 2122 high knees
 1. scissors
