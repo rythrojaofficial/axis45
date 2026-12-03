@@ -31,10 +31,9 @@ IR twisting
 ## Exercise Back to Basics
 
 ### Running Drills
-_2 Ea_
+
 1. skip for height, distance
 1. 1211 2122 high knees
-1. scissors
 1. low lateral shuffle
 1. Partner Band resisted Sprinting _red & grey bands_
     1. forward, side, side, backward 
@@ -45,12 +44,13 @@ _can circuit or first 2 second 2_
 _2-3 sets_
 
 1. 5r Trap bar jump _floor_ + 5r TB high pull _mid thigh_
-3. 10r calf raise + 5r concentric Box squat 
-2. 10r incline Press _DB_ + 5r push press
+3. 10r calf raise + 5r concentric Box squat
+
+2. 5r push press + 10r incline Press _DB
 4. 5r cable chop L/R
 
-### eccentric
-1. 3x8r RDL 1 down 2 up _trap bar + dumbells_
+### eccentric circuit
+1. 2x8r RDL 1 down 2 up _trap bar + dumbells_
 1. 2x8r step down _benches around block and heavy bag, with kbs, or weight plates_
 1. 2x8r curtsey step down _same as above_
 
