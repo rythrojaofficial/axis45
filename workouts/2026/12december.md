@@ -44,15 +44,16 @@ _can circuit or first 2 second 2_
 _2-3 sets_
 
 1. 5r Trap bar jump _floor_ + 5r TB high pull _mid thigh_
-3. 10r calf raise + 5r concentric Box squat
+2. 5r Shoulder Press + 5r push press  
 
-2. 5r push press + 10r incline Press _DB
-4. 5r cable chop L/R
 
-### eccentric circuit
-1. 2x8r RDL 1 down 2 up _trap bar + dumbells_
-1. 2x8r step down _benches around block and heavy bag, with kbs, or weight plates_
-1. 2x8r curtsey step down _same as above_
+3. 10r calf raise + 5r concentric Box Squat
+4. 5r cable chop L/R + 5r Band Chop
+
+### eccentric
+1. 12r RDL 1 down 2 up _trap bar + dumbells_
+1. 12r step down _benches around block and heavy bag, with kbs, or weight plates_
+1. 12r curtsey step down _same as above_
 
 
 ### straight arm
