@@ -64,10 +64,10 @@ _2-3 sets_
 1. prone back extension _30s ea?_
     1. upper middle, L/R
     2. L/R Straight, LR bent
-
+<!-- 
 1. nexercise
     1. hand resisted neck _20s each?_
         1. hands behind head _back, L, R, circle, circle_
         1. side, side _side, circle, circle_
         1. hands at front _front, L, R, circle_
-    1. shrug _up+fwd, R/L, + up hold_  
+    1. shrug _up+fwd, R/L, + up hold_   -->
