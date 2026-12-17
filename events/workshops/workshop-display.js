@@ -11,6 +11,11 @@ displayUpcoming();
 console.log('setting up workshop Codes Array')
 let workshopCodesArray = [
     {
+        name:'261217btwist',
+        code:'6decbt',
+        mdEl:''
+    },
+    {
         name:'241103backflip',
         code:'4novbf',
         mdEl:''
@@ -51,11 +56,7 @@ let workshopCodesArray = [
     {
         name:'261210twisting',
         code:'6dectwist'
-    },
-    {
-        name:'251218btwist',
-        code:'6decbt'
-    },
+    }
     
 
 ]
